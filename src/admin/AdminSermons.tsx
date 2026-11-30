@@ -29,7 +29,7 @@ export const AdminSermons: React.FC = () => {
     category: 'Latest Sermons' as Sermon['category'],
     videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ',
     audioUrl: '',
-    thumbnailUrl: '/src/assets/images/hero_sda_worship_1793870390351.jpg',
+    thumbnailUrl: '/assets/images/hero_sda_worship_1793870390351.jpg',
     duration: '40 min',
     featured: false,
   });
@@ -53,7 +53,7 @@ export const AdminSermons: React.FC = () => {
       category: 'Latest Sermons',
       videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ',
       audioUrl: '',
-      thumbnailUrl: '/src/assets/images/hero_sda_worship_1793870390351.jpg',
+      thumbnailUrl: '/assets/images/hero_sda_worship_1793870390351.jpg',
       duration: '38 min',
       featured: false,
     });

@@ -27,7 +27,7 @@ export const AdminEvents: React.FC = () => {
     venue: 'Main Sanctuary',
     category: 'Evangelism' as ChurchEvent['category'],
     description: '',
-    imageUrl: '/src/assets/images/bible_study_scripture_1793870392769.jpg',
+    imageUrl: '/assets/images/bible_study_scripture_1793870392769.jpg',
     registrationRequired: true,
   });
 
@@ -47,7 +47,7 @@ export const AdminEvents: React.FC = () => {
       venue: 'Main Sanctuary',
       category: 'Evangelism',
       description: '',
-      imageUrl: '/src/assets/images/bible_study_scripture_1793870392769.jpg',
+      imageUrl: '/assets/images/bible_study_scripture_1793870392769.jpg',
       registrationRequired: true,
     });
     setIsModalOpen(true);

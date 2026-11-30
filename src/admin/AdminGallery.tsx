@@ -10,7 +10,7 @@ export const AdminGallery: React.FC = () => {
   const [form, setForm] = useState({
     title: '',
     category: 'Church Services' as GalleryItem['category'],
-    imageUrl: '/src/assets/images/welcome_congregation_1793870391204.jpg',
+    imageUrl: '/assets/images/welcome_congregation_1793870391204.jpg',
     date: 'March 2026',
     description: '',
   });
@@ -24,7 +24,7 @@ export const AdminGallery: React.FC = () => {
     setForm({
       title: '',
       category: 'Church Services',
-      imageUrl: '/src/assets/images/welcome_congregation_1793870391204.jpg',
+      imageUrl: '/assets/images/welcome_congregation_1793870391204.jpg',
       date: 'March 2026',
       description: '',
     });

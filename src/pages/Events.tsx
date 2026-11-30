@@ -64,7 +64,7 @@ export const Events: React.FC = () => {
         {/* Half Clear Background Image: clear photograph on right, deep blue gradient on left for text readability */}
         <div className="absolute inset-0 z-0 overflow-hidden">
           <img
-            src="/src/assets/images/events_community_bg_1793890647197.jpg"
+            src="/assets/images/events_community_bg_1793890647197.jpg"
             alt="Church Events and Community"
             className="w-full h-full object-cover object-right opacity-90"
           />

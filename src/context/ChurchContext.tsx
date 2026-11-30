@@ -15,10 +15,10 @@ import {
 } from '../types';
 
 // Pre-generated high-fidelity image assets
-const HERO_IMAGE = '/src/assets/images/hero_sda_worship_1793870390351.jpg';
-const WELCOME_IMAGE = '/src/assets/images/welcome_congregation_1793870391204.jpg';
-const YOUTH_IMAGE = '/src/assets/images/adventist_youth_pathfinders_1793870391887.jpg';
-const BIBLE_IMAGE = '/src/assets/images/bible_study_scripture_1793870392769.jpg';
+const HERO_IMAGE = '/assets/images/hero_sda_worship_1793870390351.jpg';
+const WELCOME_IMAGE = '/assets/images/welcome_congregation_1793870391204.jpg';
+const YOUTH_IMAGE = '/assets/images/adventist_youth_pathfinders_1793870391887.jpg';
+const BIBLE_IMAGE = '/assets/images/bible_study_scripture_1793870392769.jpg';
 
 const INITIAL_SETTINGS: ChurchSettings = {
   churchName: 'The Seventh-day Adventist Church',

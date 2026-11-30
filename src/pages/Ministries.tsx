@@ -42,7 +42,7 @@ export const Ministries: React.FC = () => {
         {/* Half Clear Background Image: clear photograph on right, deep blue gradient on left for text readability */}
         <div className="absolute inset-0 z-0 overflow-hidden">
           <img
-            src="/src/assets/images/adventist_youth_pathfinders_1793870391887.jpg"
+            src="/assets/images/adventist_youth_pathfinders_1793870391887.jpg"
             alt="Adventist Youth and Ministries"
             className="w-full h-full object-cover object-right opacity-90"
           />

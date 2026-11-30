@@ -56,7 +56,7 @@ export const Contact: React.FC = () => {
         {/* Half Clear Background Image: clear photograph on right, deep blue gradient on left for text readability */}
         <div className="absolute inset-0 z-0 overflow-hidden">
           <img
-            src="/src/assets/images/church_welcome_bg_1793890691225.jpg"
+            src="/assets/images/church_welcome_bg_1793890691225.jpg"
             alt="Contact Our Church Fellowship"
             className="w-full h-full object-cover object-right opacity-90"
           />

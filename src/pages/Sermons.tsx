@@ -46,7 +46,7 @@ export const Sermons: React.FC = () => {
         {/* Half Clear Background Image: clear photograph on right, deep blue gradient on left for text readability */}
         <div className="absolute inset-0 z-0 overflow-hidden">
           <img
-            src="/src/assets/images/sermon_media_bg_1793890632843.jpg"
+            src="/assets/images/sermon_media_bg_1793890632843.jpg"
             alt="SDA Church Sermons and Media"
             className="w-full h-full object-cover object-right opacity-90"
           />

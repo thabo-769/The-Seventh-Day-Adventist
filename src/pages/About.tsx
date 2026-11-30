@@ -28,7 +28,7 @@ export const About: React.FC = () => {
         {/* Half Clear Background Image: clear photograph on right, deep blue gradient on left for text readability */}
         <div className="absolute inset-0 z-0 overflow-hidden">
           <img
-            src="/src/assets/images/church_programmes_bg_1793890619763.jpg"
+            src="/assets/images/church_programmes_bg_1793890619763.jpg"
             alt="About The Seventh-day Adventist Church Sanctuary"
             className="w-full h-full object-cover object-right opacity-90"
           />
@@ -78,7 +78,7 @@ export const About: React.FC = () => {
             <div className="lg:col-span-6 relative">
               <div className="rounded-2xl overflow-hidden shadow-xl border border-stone-200">
                 <img
-                  src="/src/assets/images/bible_study_scripture_1793870392769.jpg"
+                  src="/assets/images/bible_study_scripture_1793870392769.jpg"
                   alt="Holy Bible on Oak Desk"
                   className="w-full h-[440px] object-cover"
                 />

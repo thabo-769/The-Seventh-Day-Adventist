@@ -273,7 +273,7 @@ export const Beliefs: React.FC = () => {
         {/* Half Clear Background Image: clear photograph on right, deep blue gradient on left for text readability */}
         <div className="absolute inset-0 z-0 overflow-hidden">
           <img
-            src="/src/assets/images/bible_study_scripture_1793870392769.jpg"
+            src="/assets/images/bible_study_scripture_1793870392769.jpg"
             alt="The Holy Scriptures and Fundamental Beliefs"
             className="w-full h-full object-cover object-right opacity-90"
           />

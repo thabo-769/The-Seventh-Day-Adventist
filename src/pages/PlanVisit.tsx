@@ -67,7 +67,7 @@ export const PlanVisit: React.FC = () => {
         {/* Half Clear Background Image: clear photograph on right, deep blue gradient on left for text readability */}
         <div className="absolute inset-0 z-0 overflow-hidden">
           <img
-            src="/src/assets/images/plan_visit_bg_1793890677755.jpg"
+            src="/assets/images/plan_visit_bg_1793890677755.jpg"
             alt="Seventh-day Adventist Church Building and Welcome Campus"
             className="w-full h-full object-cover object-right opacity-90"
           />

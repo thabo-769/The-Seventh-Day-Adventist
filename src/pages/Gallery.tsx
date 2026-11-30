@@ -27,7 +27,7 @@ export const Gallery: React.FC = () => {
         {/* Half Clear Background Image: clear photograph on right, deep blue gradient on left for text readability */}
         <div className="absolute inset-0 z-0 overflow-hidden">
           <img
-            src="/src/assets/images/welcome_congregation_1793870391204.jpg"
+            src="/assets/images/welcome_congregation_1793870391204.jpg"
             alt="Church Photo & Media Gallery"
             className="w-full h-full object-cover object-right opacity-90"
           />

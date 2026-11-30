@@ -53,7 +53,7 @@ export const Home: React.FC = () => {
             initial={{ scale: 1.1 }}
             animate={{ scale: 1.03 }}
             transition={{ duration: 1.8, ease: 'easeOut' }}
-            src="/src/assets/images/hero_sda_worship_1793870390351.jpg"
+            src="/assets/images/hero_sda_worship_1793870390351.jpg"
             alt="Seventh-day Adventist Church Sanctuary"
             referrerPolicy="no-referrer"
             className="w-full h-full object-cover object-center"
@@ -192,7 +192,7 @@ export const Home: React.FC = () => {
               className="relative rounded-2xl overflow-hidden shadow-xl border border-stone-200"
             >
               <img
-                src="/src/assets/images/welcome_congregation_1793870391204.jpg"
+                src="/assets/images/welcome_congregation_1793870391204.jpg"
                 alt="Seventh-day Adventist Church Congregation"
                 referrerPolicy="no-referrer"
                 className="w-full h-[420px] sm:h-[480px] object-cover"
