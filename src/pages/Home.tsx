@@ -6,8 +6,6 @@ import { useChurch } from '../context/ChurchContext';
 import {
   Calendar,
   Clock,
-  Play,
-  Volume2,
   BookOpen,
   Users,
   Heart,
@@ -17,9 +15,7 @@ import {
 } from 'lucide-react';
 
 export const Home: React.FC = () => {
-  const { sermons, events, programmes, settings, setActiveVideo, setActiveAudio } = useChurch();
-
-  const featuredSermon = sermons.find((s) => s.featured) || sermons[0];
+  const { events, programmes, settings } = useChurch();
   const upcomingEvents = events.slice(0, 3);
 
   // Staggered word animation variants for the main headline
@@ -332,116 +328,6 @@ export const Home: React.FC = () => {
         </div>
       </section>
 
-      {/* 10. FEATURED SERMON AND MEDIA HIGHLIGHT */}
-      {featuredSermon && (
-        <section className="py-20 bg-[#080B10] text-white overflow-hidden">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
-              <div>
-                <span className="text-xs font-bold uppercase tracking-[0.2em] text-white/80 block mb-2">
-                  Sermons & Media Centre
-                </span>
-                <h2 className="text-3xl sm:text-4xl font-bold font-serif text-white">
-                  Be Inspired. Be Encouraged. Grow in Faith.
-                </h2>
-              </div>
-              <Link
-                to="/sermons"
-                className="inline-flex items-center gap-2 text-sm font-semibold text-white hover:text-stone-300 transition-colors"
-              >
-                <span>Browse All Sermons & Archive</span>
-                <ChevronRight className="w-4 h-4" />
-              </Link>
-            </div>
-
-            {/* Featured Hero Media Card with Smooth Slide */}
-            <motion.div
-              initial={{ opacity: 0, y: 35 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: '-50px' }}
-              transition={{ duration: 0.75, ease: [0.16, 1, 0.3, 1] }}
-              className="grid grid-cols-1 lg:grid-cols-12 gap-8 bg-[#101520] rounded-2xl overflow-hidden border border-white/10 shadow-2xl"
-            >
-              {/* Thumbnail / Player Preview */}
-              <div className="lg:col-span-7 relative group aspect-video lg:aspect-auto">
-                <img
-                  src={featuredSermon.thumbnailUrl}
-                  alt={featuredSermon.title}
-                  className="w-full h-full object-cover group-hover:scale-102 transition-transform duration-500"
-                />
-                <div className="absolute inset-0 bg-black/40 group-hover:bg-black/25 transition-colors flex items-center justify-center">
-                  <button
-                    onClick={() => setActiveVideo(featuredSermon)}
-                    className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-[#005482] text-white flex items-center justify-center shadow-2xl hover:scale-105 active:scale-95 transition-transform"
-                    aria-label="Play Featured Sermon"
-                  >
-                    <Play className="w-8 h-8 ml-1" />
-                  </button>
-                </div>
-                <div className="absolute bottom-4 left-4 bg-black/75 px-3 py-1 rounded text-xs font-mono text-white">
-                  {featuredSermon.duration}
-                </div>
-              </div>
-
-              {/* Sermon Details */}
-              <div className="lg:col-span-5 p-8 sm:p-10 flex flex-col justify-between">
-                <div>
-                  <div className="flex items-center gap-2 text-xs text-white/80 font-semibold uppercase tracking-wider mb-3">
-                    <span>Featured Sabbath Message</span>
-                    <span>·</span>
-                    <span>{featuredSermon.category}</span>
-                  </div>
-
-                  <h3 className="text-2xl sm:text-3xl font-bold font-serif text-white mb-4 leading-snug">
-                    {featuredSermon.title}
-                  </h3>
-
-                  <div className="space-y-1.5 text-xs text-stone-300 mb-6">
-                    <div className="flex items-center gap-2">
-                      <span className="font-semibold text-white">{featuredSermon.speaker}</span>
-                      <span className="text-stone-500">·</span>
-                      <span className="text-stone-400">{featuredSermon.speakerRole}</span>
-                    </div>
-                    <div className="text-white/90 font-medium flex items-center gap-1.5">
-                      <BookOpen className="w-3.5 h-3.5 text-white/80" />
-                      <span>{featuredSermon.scripture}</span>
-                    </div>
-                    <div className="text-stone-400 flex items-center gap-1.5">
-                      <Calendar className="w-3.5 h-3.5" />
-                      <span>{featuredSermon.date}</span>
-                    </div>
-                  </div>
-
-                  <p className="text-sm text-stone-300 leading-relaxed mb-6">
-                    {featuredSermon.description}
-                  </p>
-                </div>
-
-                <div className="flex flex-wrap items-center gap-4 pt-4 border-t border-white/10">
-                  <button
-                    onClick={() => setActiveVideo(featuredSermon)}
-                    className="px-5 py-2.5 text-xs font-semibold uppercase tracking-wider bg-[#005482] hover:bg-[#004266] text-white rounded-lg flex items-center gap-2 shadow-sm transition-colors"
-                  >
-                    <Play className="w-4 h-4" />
-                    <span>Watch Sermon</span>
-                  </button>
-
-                  {featuredSermon.audioUrl && (
-                    <button
-                      onClick={() => setActiveAudio(featuredSermon)}
-                      className="px-5 py-2.5 text-xs font-semibold uppercase tracking-wider bg-white/10 hover:bg-white/20 text-white border border-white/20 rounded-lg flex items-center gap-2 transition-colors"
-                    >
-                      <Volume2 className="w-4 h-4" />
-                      <span>Listen Audio</span>
-                    </button>
-                  )}
-                </div>
-              </div>
-            </motion.div>
-          </div>
-        </section>
-      )}
-
       {/* 11. UPCOMING EVENTS */}
       <section className="py-20 bg-white overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -541,12 +427,6 @@ export const Home: React.FC = () => {
               >
                 <Heart className="w-4 h-4" />
                 <span>Return Tithe & Support Online</span>
-              </Link>
-              <Link
-                to="/resources"
-                className="px-6 py-3 text-center text-xs font-semibold uppercase tracking-wider text-[#005482] bg-white border border-[#397CA0]/30 hover:bg-stone-50 rounded-lg transition-colors"
-              >
-                Request Free Bible Study
               </Link>
             </div>
           </div>

@@ -23,6 +23,46 @@ body {
   font-family: 'Poppins', system-ui, -apple-system, sans-serif;
 }
 
+.values-marquee {
+  overflow: hidden;
+  width: 100%;
+  padding-block: 0.25rem;
+}
+
+.values-marquee__track {
+  display: flex;
+  width: max-content;
+  gap: 1.5rem;
+  animation: values-marquee-scroll 42s linear infinite reverse;
+}
+
+.values-marquee__card {
+  flex: 0 0 clamp(17rem, 31vw, 24rem);
+}
+
+.values-marquee:hover .values-marquee__track,
+.values-marquee:focus-within .values-marquee__track {
+  animation-play-state: paused;
+}
+
+@keyframes values-marquee-scroll {
+  to {
+    transform: translateX(calc(-50% - 0.75rem));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .values-marquee__track {
+    animation: none;
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .values-marquee__card[aria-hidden="true"] {
+    display: none;
+  }
+}
+
 ::selection {
   background-color: #005482;
   color: #ffffff;

@@ -1,5 +1,4 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
 import {
   Heart,
   BookOpen,
@@ -7,7 +6,6 @@ import {
   Compass,
   Award,
   CheckCircle2,
-  ArrowRight,
 } from 'lucide-react';
 
 export const About: React.FC = () => {
@@ -160,79 +158,32 @@ export const About: React.FC = () => {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {values.map((val, idx) => (
-              <div
-                key={val.title}
-                className="p-6 rounded-xl bg-[#F5F7F9] border border-stone-200/80 hover:border-[#397CA0]/40 transition-all"
-              >
-                <div className="flex items-center gap-3 mb-3">
-                  <div className="w-7 h-7 rounded-full bg-[#005482] text-white flex items-center justify-center text-xs font-bold shrink-0">
-                    {idx + 1}
+          <div className="values-marquee" aria-label="Our core values">
+            <div className="values-marquee__track">
+              {[...values, ...values].map((val, idx) => (
+                <div
+                  key={`${val.title}-${idx}`}
+                  className="values-marquee__card p-6 rounded-xl bg-[#F5F7F9] border border-stone-200/80 hover:border-[#397CA0]/40 transition-colors"
+                  aria-hidden={idx >= values.length}
+                >
+                  <div className="flex items-center gap-3 mb-3">
+                    <div className="w-7 h-7 rounded-full bg-[#005482] text-white flex items-center justify-center text-xs font-bold shrink-0">
+                      {(idx % values.length) + 1}
+                    </div>
+                    <h3 className="text-lg font-bold font-serif text-stone-900">
+                      {val.title}
+                    </h3>
                   </div>
-                  <h3 className="text-lg font-bold font-serif text-stone-900">
-                    {val.title}
-                  </h3>
+                  <p className="text-xs sm:text-sm text-stone-600 leading-relaxed">
+                    {val.desc}
+                  </p>
                 </div>
-                <p className="text-xs sm:text-sm text-stone-600 leading-relaxed">
-                  {val.desc}
-                </p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Global Impact & Stewardship Strip */}
-      <section className="py-16 bg-[#080B10] text-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center divide-y md:divide-y-0 md:divide-x divide-white/10">
-            <div className="py-2 px-4">
-              <div className="text-3xl sm:text-4xl font-bold font-mono text-[#397CA0]">22M+</div>
-              <div className="text-xs text-stone-300 mt-1 uppercase tracking-wider">Baptized Believers</div>
-            </div>
-            <div className="py-2 px-4">
-              <div className="text-3xl sm:text-4xl font-bold font-mono text-[#397CA0]">200+</div>
-              <div className="text-xs text-stone-300 mt-1 uppercase tracking-wider">Countries & Territories</div>
-            </div>
-            <div className="py-2 px-4">
-              <div className="text-3xl sm:text-4xl font-bold font-mono text-[#397CA0]">9,000+</div>
-              <div className="text-xs text-stone-300 mt-1 uppercase tracking-wider">Schools & Universities</div>
-            </div>
-            <div className="py-2 px-4">
-              <div className="text-3xl sm:text-4xl font-bold font-mono text-[#397CA0]">220+</div>
-              <div className="text-xs text-stone-300 mt-1 uppercase tracking-wider">Hospitals & Sanitoriums</div>
+              ))}
             </div>
           </div>
         </div>
       </section>
 
-      {/* Call to action */}
-      <section className="py-16 bg-[#EAF3F8] text-center">
-        <div className="max-w-3xl mx-auto px-4">
-          <h2 className="text-2xl sm:text-3xl font-bold font-serif text-[#080B10] mb-4">
-            Explore What We Believe
-          </h2>
-          <p className="text-sm text-stone-700 mb-6 leading-relaxed">
-            Discover how Scripture informs our doctrine, from the Seventh-day Sabbath to the blessed hope of the resurrection.
-          </p>
-          <div className="flex flex-wrap items-center justify-center gap-4">
-            <Link
-              to="/beliefs"
-              className="px-6 py-3 text-xs font-semibold uppercase tracking-wider text-white bg-[#005482] hover:bg-[#004266] rounded-lg shadow-sm transition-colors flex items-center gap-2"
-            >
-              <span>Explore 28 Fundamental Beliefs</span>
-              <ArrowRight className="w-4 h-4" />
-            </Link>
-            <Link
-              to="/plan-visit"
-              className="px-6 py-3 text-xs font-semibold uppercase tracking-wider text-[#005482] bg-white border border-[#397CA0]/30 hover:bg-stone-50 rounded-lg transition-colors"
-            >
-              Visit Our Congregation
-            </Link>
-          </div>
-        </div>
-      </section>
     </div>
   );
 };

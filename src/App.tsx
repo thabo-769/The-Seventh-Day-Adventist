@@ -12,9 +12,7 @@ import { Home } from './pages/Home';
 import { About } from './pages/About';
 import { Beliefs } from './pages/Beliefs';
 import { Ministries } from './pages/Ministries';
-import { Sermons } from './pages/Sermons';
 import { Events } from './pages/Events';
-import { Resources } from './pages/Resources';
 import { Gallery } from './pages/Gallery';
 import { Giving } from './pages/Giving';
 import { PlanVisit } from './pages/PlanVisit';
@@ -84,26 +82,10 @@ export default function App() {
             }
           />
           <Route
-            path="/sermons"
-            element={
-              <PublicLayout>
-                <Sermons />
-              </PublicLayout>
-            }
-          />
-          <Route
             path="/events"
             element={
               <PublicLayout>
                 <Events />
-              </PublicLayout>
-            }
-          />
-          <Route
-            path="/resources"
-            element={
-              <PublicLayout>
-                <Resources />
               </PublicLayout>
             }
           />

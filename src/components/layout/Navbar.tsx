@@ -21,14 +21,12 @@ export const Navbar: React.FC = () => {
     setMobileMenuOpen(false);
   }, [location.pathname]);
 
-  // Specified centre links: Home, About Us, Ministries, Sermons, Events, Resources, Contact
+  // Primary public navigation links
   const navLinks = [
     { name: 'Home', path: '/' },
     { name: 'About Us', path: '/about' },
     { name: 'Ministries', path: '/ministries' },
-    { name: 'Sermons', path: '/sermons' },
     { name: 'Events', path: '/events' },
-    { name: 'Resources', path: '/resources' },
     { name: 'Contact', path: '/contact' },
   ];
 

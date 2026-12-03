@@ -40,9 +40,6 @@ export const Footer: React.FC = () => {
                 <Link to="/ministries" className="hover:text-white transition-colors">Church Ministries</Link>
               </li>
               <li>
-                <Link to="/sermons" className="hover:text-white transition-colors">Sermons & Media</Link>
-              </li>
-              <li>
                 <Link to="/events" className="hover:text-white transition-colors">Upcoming Events</Link>
               </li>
               <li>
@@ -59,9 +56,6 @@ export const Footer: React.FC = () => {
             <ul className="space-y-2 text-sm text-stone-300">
               <li>
                 <Link to="/plan-visit" className="hover:text-white transition-colors">Plan Your Sabbath Visit</Link>
-              </li>
-              <li>
-                <Link to="/resources" className="hover:text-white transition-colors">Request Bible Studies</Link>
               </li>
               <li>
                 <Link to="/giving" className="hover:text-white transition-colors">Tithe & Offerings</Link>

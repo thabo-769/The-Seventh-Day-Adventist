@@ -438,7 +438,7 @@ export const Beliefs: React.FC = () => {
             We offer complimentary, personalized Bible studies in person or online. Our pastors and trained Bible workers are here to answer your questions.
           </p>
           <Link
-            to="/resources"
+            to="/contact"
             className="inline-flex items-center gap-2 px-6 py-3 text-xs font-semibold uppercase tracking-wider text-white bg-[#005482] hover:bg-[#004266] rounded-lg shadow-sm transition-colors"
           >
             <span>Request Free Bible Study Series</span>
